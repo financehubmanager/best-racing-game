@@ -1,0 +1,189 @@
+{
+ "slug": "best-racing-game-20261202-2000",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT (weak)",
+ "win_rate": 0.5,
+ "n_calls": 4,
+ "total_tokens": 28471,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is visibly a complete racing game with track, car, lap counter, speed readout, finish line, and results; B is a block-dodging game, not racing."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A shows race standings, lap timing, drift points, and multiple cars; B shows only simple obstacle dodging."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A communicates speed, racing line, drift scoring, and race-start/finish states; B has minimal arcade feedback."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A has a distinctive volcano-ring track, minimap, car silhouettes, and unobtrusive HUD; B is generic block-dodging."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's source is cleanly split into clear game modules such as world, render, hud, input, audio, and shots."
+       }
+      ],
+      "reason": "Criterion 1 decides: Entry A is a recognizable, playable racing game with visible lap, speed, finish, and results systems, while Entry B is a different genre entirely.",
+      "tokens": 3463
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is visibly a complete racing game with track, car, lap counter, speed readout, finish line, and results; A is a block-dodging arcade game."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B shows lap position, multiple named cars, best-lap timing, drift points, and a minimap, while A only shows block dodging."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B communicates speed, drift scoring, final-lap tension, and race HUD clearly in the screenshots; A is much simpler."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B has a distinctive volcano-ring racing presentation and compact HUD; A looks like a generic block-dodging game."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's outline shows clear modular source files for config, world, render, HUD, input, audio, and shots."
+       }
+      ],
+      "reason": "Entry A is not a racing game, while Entry B visibly delivers a complete race with a recognizable track, car, lap counter, speed readout, finish line, and results screen. That makes criterion 1 decisive in B's favor.",
+      "tokens": 3837
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 7300
+   }
+  ],
+  [
+   "REF-SQUALL-LINE-#1",
+   {
+    "x": "NEW",
+    "y": "REF-SQUALL-LINE-#1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-SQUALL-LINE-#1"
+      ],
+      "winner": "REF-SQUALL-LINE-#1",
+      "margin": 4,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A shows a recognizable track, car, lap counter, speed readout, and finish line; B is a flight game, not a racing game."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B shows far more mission systems and depth; A is a simple three-lap race."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B's HUD, gauges, and feedback are much richer; A is clean but sparse."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B has a distinctive, dense visual identity; A is a generic top-down racing look."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's outline shows clear source modules; B's source is withheld."
+       }
+      ],
+      "reason": "A is a complete racing game and wins criterion 1, but B is vastly denser and more polished in its visible HUD, mission flow, and art, so the later criteria outweigh.",
+      "tokens": 4600
+     },
+     {
+      "order": [
+       "REF-SQUALL-LINE-#1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is a complete racing game with a recognizable track, car, lap counter, speed readout, and finish line; A is a flight game."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B shows racing depth with six cars, laps, drift points, and positions; A's depth is flight-specific."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B shows speed, drift points, and a final-lap finish; A's polish is not racing feel."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A has a more distinctive, dense visual identity; B is clean but simple."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's source is split into clear modules; A's source is withheld."
+       }
+      ],
+      "reason": "B is the only entry that satisfies the racing-game criterion, with a recognizable track, car, lap counter, speed readout, and finish line; A is a flight game and cannot meet the racing criteria.",
+      "tokens": 16571
+     }
+    ],
+    "avg_margin": -0.5,
+    "winner": "REF-SQUALL-LINE-#1",
+    "n_calls": 2,
+    "total_tokens": 21171
+   }
+  ]
+ ]
+}
